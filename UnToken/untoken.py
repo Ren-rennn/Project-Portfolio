@@ -23,7 +23,7 @@ while True:
     prompt = "\n".join(window)
 
     try:
-        response = client.odels.generate_content(
+        response = client.models.generate_content(
             model=MODEL,
             contents=prompt,
         )
